@@ -1,5 +1,17 @@
 # **logger API**
 
+## **Example Setup**
+```lua
+local logwrite = logger:new("TestScript.lua")
+logwrite:setLevel("debug")
+logwrite:setFile(lfs.writedir().."Logs/TestScript.log")
+
+function Test()
+    logwrite:info("Test()", "This is a info message")
+end
+Test()
+```
+
 ## **Enumerators**
 
 ### **logger.enum**
