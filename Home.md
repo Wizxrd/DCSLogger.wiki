@@ -67,7 +67,6 @@ level     | enum   | yes      | the max level to be allowed to write to a log fi
 ***Return:*** #logger  
 ***Examples:***
 ```lua
-logger:setLevel(4)
 logwrite:setLevel(logger.levels.error)
 
 logwrite:error("errorMessage", "this message will be logged")
