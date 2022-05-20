@@ -1,8 +1,8 @@
 # **logger API**
 
-## **Enums**
+## **Enumerators**
 
-### **logger.levels**
+### **logger.enum**
 Level   | Number
 --------|--------
 off     | 0
